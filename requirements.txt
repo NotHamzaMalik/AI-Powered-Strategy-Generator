@@ -1,0 +1,4 @@
+langchain-classic
+langchain-google-genai
+streamlit
+python-dotenv
